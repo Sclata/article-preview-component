@@ -1,0 +1,25 @@
+:root {
+  /* Colors */
+  --col_white: #ffffff;
+  --col_grey_900: #48556a;
+  --col_grey_500: #6e8098;
+  --col_grey_400: #9daec2;
+  --col_grey_200: #ecf2f8;
+
+  /* Text Presets */
+  --tp1_size: 1.25rem;
+  --tp1_line_height: 1.3;
+  --tp1_spacing: 0.015625rem;
+  --tp1_weight: 700;
+
+  --tp2_size: 0.8125rem;
+  --tp2_line_height: 1.4;
+  --tp2_spacing: 0.12%;
+  --tp2_med_weight: 500;
+  --tp2_bold_weight: 700;
+
+  --tp3_size: 0.8125rem;
+  --tp3_line_height: 1.4;
+  --tp3_spacing: 25%;
+  --tp3_weight: 400;
+}

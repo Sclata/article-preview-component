@@ -1,0 +1,33 @@
+@import url('../../styles/variables.css');
+
+@scope (.author) {
+  :scope {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    line-height: var(--tp2_line_height);
+    font-size: var(--tp2_size);
+    letter-spacing: var(--tp2_spacing);
+  }
+
+  img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+  }
+
+  .author__details {
+    display: flex;
+    flex-direction: column;
+  }
+
+  h1 {
+    font-weight: var(--tp2_bold_weight);
+    color: var(--col_grey_900);
+  }
+
+  h2 {
+    font-weight: var(--tp2_med_weight);
+    color: var(--col_grey_400);
+  }
+}

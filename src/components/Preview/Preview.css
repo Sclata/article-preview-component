@@ -1,0 +1,104 @@
+@import url('../../styles/variables.css');
+
+@scope (.preview) to (.author) {
+  :scope {
+    --def_bord_rad: 0.625rem;
+    border-radius: var(--def_bord_rad);
+    display: flex;
+    flex-direction: column;
+    max-width: 20rem;
+    background-color: var(--col_white);
+  }
+  .preview__hero {
+    border-start-start-radius: var(--def_bord_rad);
+    border-start-end-radius: var(--def_bord_rad);
+  }
+  h1 {
+    font-size: var(--tp1_size);
+    font-weight: var(--tp1_weight);
+    line-height: var(--tp1_line_height);
+    letter-spacing: var(--tp1_spacing);
+    color: var(--col_grey_900);
+  }
+
+  p {
+    font-size: var(--tp2_size);
+    font-weight: var(--tp2_med_weight);
+    line-height: var(--tp2_line_height);
+    letter-spacing: var(--tp2_spacing);
+    color: var(--col_grey_500);
+  }
+
+  .preview__header {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .preview__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .preview__content {
+    padding: 1rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  button {
+    border-radius: 50%;
+    width: 2rem;
+    height: 2rem;
+    border: none;
+  }
+
+  .share__button {
+    margin: auto;
+  }
+
+  .button:active {
+    background-color: var(--col_grey_500);
+  }
+
+  button:hover {
+    cursor: pointer;
+  }
+
+  @media screen and (min-width: 600px) {
+    :scope {
+      max-width: 730px;
+      flex-direction: row;
+      gap: 0;
+    }
+    .preview__hero {
+      max-width: 280px;
+      border-start-start-radius: var(--def_bord_rad);
+      border-start-end-radius: 0;
+      border-end-start-radius: var(--def_bord_rad);
+    }
+    .preview__header {
+      margin-top: 0;
+    }
+    .preview__content {
+      gap: 1.5rem;
+      padding: 2.5rem;
+    }
+  }
+}
+
+@scope (.preview) to (.share) {
+  @media screen and (min-width: 600px) {
+    button:active > .share__button {
+      filter: brightness(0) saturate(100%) invert(100%) sepia(99%) saturate(0%)
+        hue-rotate(277deg) brightness(105%) contrast(100%);
+    }
+
+    button:active {
+      background-color: var(--col_grey_500);
+    }
+  }
+}
