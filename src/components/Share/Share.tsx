@@ -1,9 +1,9 @@
 import './Share.css';
 
 const icons: string[] = [
-  'src/assets/images/icon-facebook.svg',
-  'src/assets/images/icon-twitter.svg',
-  'src/assets/images/icon-pinterest.svg',
+  './images/icon-facebook.svg',
+  './images/icon-twitter.svg',
+  './images/icon-pinterest.svg',
 ];
 
 export type ShareProps = {
@@ -15,7 +15,7 @@ export type ShareProps = {
 export function Share({
   title = 'SHARE',
   shareIcons = icons,
-  toggleButton = 'src/assets/images/icon-share.svg',
+  toggleButton = './images/icon-share.svg',
 }: ShareProps) {
   return (
     <div id='sharePopover' className='share' popover='manual'>

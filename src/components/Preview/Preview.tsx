@@ -33,7 +33,7 @@ export function Preview({
             <button popoverTarget='sharePopover' popoverTargetAction='toggle'>
               <img
                 className='share__button'
-                src='src/assets/images/icon-share.svg'
+                src='./images/icon-share.svg'
                 alt=''
               />
             </button>
